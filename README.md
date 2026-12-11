@@ -13,7 +13,7 @@ Windows x86 插件，用于在 Left 4 Dead 2 的 L4N Survivor 模型列表中选
 2. 将发行 ZIP 里的 `bin` 合并到 `Left 4 Dead 2` 游戏根目录。在游戏启动项里写上`+l4n_bonesetup_patch 1`
 3. 进入地图，启用 L4N Survivor，从模型列表选择已安装的模型。控制台命令 `l4nsurvivor_select` 可以列出可选择的模型。
 
-原测试环境使用 L4N 2.58.0 x86、指定的 EVO 模型模块，并设置了 `l4n_bonesetup_patch 1`。插件会核验相关模块的构建版本，更新 L4N、EVO 或游戏后请重新验证。
+原测试环境使用 L4N 2.58.0 x86、更新于 12 月 6 日 下午 1:07的 EVO ，并设置了 `l4n_bonesetup_patch 1`。
 
 | 前置模块 | 实测构建的 SHA-256 |
 | --- | --- |
@@ -40,3 +40,4 @@ $gameDir = 'D:/SteamLibrary/steamapps/common/Left 4 Dead 2'
 | `BoneCacheGuard.dll` | `4e722606e2134dd7c22590489bfc27c4a97fe5b016328630bfb90333dfe4d1c8` |
 
 如果你知道怎么直接用 L4N Survivor 加载 255 骨骼模型，或者对这次骨骼缓存崩溃有更好的修法，欢迎提交 issue。如果出现 bug，也欢迎报告，最好附上日志等必要信息，只要我ai额度没用完我一定和你一起研究。
+理论上 l4n 和 evo 更新不太可能破坏这个插件，但是valve更新游戏很有可能使这个插件失效，因为它会校验server.dll的哈希值，如果不对就拒绝安装。
