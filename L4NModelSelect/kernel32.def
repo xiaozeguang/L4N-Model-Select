@@ -1,0 +1,23 @@
+LIBRARY kernel32.dll
+EXPORTS
+  GetModuleHandleW@4
+  GetModuleHandleExW@12
+  GetProcAddress@8
+  GetModuleFileNameW@12
+  GetCurrentProcess@0
+  ReadProcessMemory@20
+  CreateFileW@28
+  ReadFile@20
+  CloseHandle@4
+  OutputDebugStringA@4
+  MultiByteToWideChar@24
+  CompareStringOrdinal@20
+  VirtualProtect@16
+  FlushInstructionCache@12
+  TlsAlloc@0
+  TlsGetValue@4
+  TlsSetValue@8
+  TlsFree@4
+  LoadLibraryExW@12
+  GetEnvironmentVariableW@12
+  ExitProcess@4
