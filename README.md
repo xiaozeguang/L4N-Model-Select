@@ -10,7 +10,7 @@ Windows x86 插件，用于在 Left 4 Dead 2 的 L4N Survivor 模型列表中选
 ## 安装
 
 1. 安装 L4N 和 L4D2Evolved，再安装能配合这套插件使用的模型包。
-2. 将发行 ZIP 里的 `bin` 合并到 `Left 4 Dead 2` 游戏根目录。在游戏启动项里写上+l4n_bonesetup_patch 1
+2. 将发行 ZIP 里的 `bin` 合并到 `Left 4 Dead 2` 游戏根目录。在游戏启动项里写上`+l4n_bonesetup_patch 1`
 3. 进入地图，启用 L4N Survivor，从模型列表选择已安装的模型。控制台命令 `l4nsurvivor_select` 可以列出可选择的模型。
 
 原测试环境使用 L4N 2.58.0 x86、指定的 EVO 模型模块，并设置了 `l4n_bonesetup_patch 1`。插件会核验相关模块的构建版本，更新 L4N、EVO 或游戏后请重新验证。
