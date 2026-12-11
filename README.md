@@ -41,4 +41,4 @@ $gameDir = 'D:/SteamLibrary/steamapps/common/Left 4 Dead 2'
 
 如果你知道怎么直接用 L4N Survivor 加载 255 骨骼模型，或者对这次骨骼缓存崩溃有更好的修法，欢迎提交 issue。如果出现 bug，也欢迎报告，最好附上日志等必要信息，只要我ai额度没用完我一定和你一起研究。
 
-理论上 l4n 和 evo 更新不太可能破坏这个插件，但是valve更新游戏很有可能使这个插件失效，因为它会校验server.dll的哈希值，如果不对就拒绝安装。
+理论上 l4n 和 evo 更新不太可能破坏这个插件，但是valve更新游戏很有可能使这个插件失效，因为它会校验server.dll的哈希值，如果不对就拒绝应用。
