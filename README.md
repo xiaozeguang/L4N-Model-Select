@@ -1,13 +1,15 @@
+我尝试做求生之路2的255骨骼mod，发现好像没有办法做到同时使用l4n survivor和255骨骼的模型，原因大概是扩容骨骼数量之后没有合适的函数让占位模型切换到255骨骼模型，于是我与ai制作了这个l4n的插件，新增了一个函数，实现了切换到指定模型的命令。然后我又发现开启l4n_bonesetup_patch 1会因为游戏清理缓存读到空指针崩溃，那就很暴力地，告诉ai遇到空指针就跳过，写出了另一个dll。试了一整场本地4人战役，崩溃确实解决了。我不是很懂代码，以下是ai写的说明：
+
 # L4N Model Select
 
-Windows x86 插件，用于在 Left 4 Dead 2 的 L4N Survivor 模型列表中选择受支持的 255 骨模型。v1.0 针对 Milltina ChristmasCherry 配套制作。
+Windows x86 插件，用于在 Left 4 Dead 2 的 L4N Survivor 模型列表中选择受支持的 255 骨模型。
 
 - **L4NModelSelect** 在游戏内提供模型选择命令，并接入配套的 EVO 模型加载功能。
 - **BoneCacheGuard** 针对已验证的本地服务端版本，处理特定的骨骼缓存异常。
 
 ## 安装
 
-1. 安装已验证的 L4N 和 L4D2Evolved，再安装能配合这套插件使用的模型包。
+1. 安装 L4N 和 L4D2Evolved，再安装能配合这套插件使用的模型包。
 2. 将发行 ZIP 里的 `bin` 合并到 `Left 4 Dead 2` 游戏根目录。
 3. 进入地图，启用 L4N Survivor，从模型列表选择已安装的模型。控制台命令 `l4nsurvivor_select` 可以列出可选择的模型。
 
@@ -36,3 +38,5 @@ $gameDir = 'D:/SteamLibrary/steamapps/common/Left 4 Dead 2'
 | --- | --- |
 | `L4NModelSelect.dll` | `7b254edfaa3c0868d9d6544cbe9583095acb6c65cbd54fc5602c899c46f5a0e0` |
 | `BoneCacheGuard.dll` | `4e722606e2134dd7c22590489bfc27c4a97fe5b016328630bfb90333dfe4d1c8` |
+
+如果你有更好的意见，比如不用加任何插件也能让l4n完美处理255骨骼而不崩溃，欢迎提交issue
