@@ -44,4 +44,4 @@ $gameDir = 'D:/SteamLibrary/steamapps/common/Left 4 Dead 2'
 理论上 l4n 和 evo 更新不太可能破坏这个插件，但是valve更新游戏很有可能使这个插件失效，因为它会校验server.dll的哈希值，如果不对就拒绝应用。
 
 
-血量战损版的第一人称手套同步由独立插件 [L4N Viewmodel Damage](https://github.com/xiaozeguang/L4N-Viewmodel-Damage) 提供。手动版无需安装该插件。
+血量战损版还需安装 [L4N Viewmodel Damage](https://github.com/xiaozeguang/L4N-Viewmodel-Damage) ，手动穿脱版无需安装该插件。
